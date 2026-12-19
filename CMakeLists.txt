@@ -11,3 +11,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 # The first executable and tests will be added in the Week 1 exercises.
+add_executable(trade_feed_engine src/main.cpp
+        src/TradeEvent.h
+        src/TradeEvent.cpp)
